@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+    <link rel="stylesheet" href="portfolioCSS.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <title>Hilario_Portfolio</title>
+    <script src="portfolioJS.js"></script>
+</head>
+<body id="body">
+    <nav class = "navbar">
+        <h1 id="main-logo"><span class="pink-letter">P</span>ortfolio.</h1> 
+            <ul class="navLinks">
+                    <li><a class="navLink" href="#">Home</a> </li>
+                    <li><a class="navLink" href="#aboutme-page">About Me</a> </li>
+                    <li><a class="navLink" href="#projects-page">Projects</a> </li>
+                    <li><a class="navLink" href="#contact-page">Contact Me</a></li>
+            </ul>
+    </nav>
+
+    <nav id="burgerNav">
+        <h1 id="main-logo"><span class="pink-letter">P</span>ortfolio.</h2>
+            <div class="burgerMenu"> 
+                <div class="burgerIcon" onclick="toggleMenu()">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <div class="navLinks2">
+                    <li><a class="navLink" href="#" onclick="toggleMenu()">Home</a> </li>
+                    <li><a class="navLink" href="#aboutme-page" onclick="toggleMenu()">About Me</a> </li>
+                    <li><a class="navLink" href="#projects-page" onclick="toggleMenu()">Projects</a> </li>
+                    <li><a class="navLink" href="#contact-page" onclick="toggleMenu()">Contact Me</a></li>
+                </div>
+            </div>
+    </nav>
+
+    <div id="introduction-page">
+        <div class="row">
+            <div class="column1">
+                <img src="img/selfportrait.png" id="portrait">
+            </div>
+            <div class="column2">
+                <h1 class="intro-text" id="first-line">Hi, I'm</h1>
+                <h1 class="intro-text" style="color: #ff41b6;"><i>Margaret Hilario</i></h1>
+                <h1 class="intro-text">and this is my</h1>
+                <h1 class="intro-text">Portfolio.</h1>
+
+                <div id="hidden-text">
+                    <h1>Hi, I'm <span style="color: #ff41b6;"><i>Margaret Hilario</i></span>
+                    and this is my Portfolio.</h1>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+
+    <br><br><br>
+
+    <div class="aboutme-page" id="aboutme-page">
+        <h1 id="logo" style="margin-left: 5%;"><span class="pink-letter">A</span>bout Me.</h1>
+        <p class="casual-text" style="margin-top: 3%;">Hi! I'm Margaret Hilario, but you can call me <span class="pink-letter">Maggie</span>.
+Welcome to my portfolio! I’m currently in my 2nd year of college at National University - MOA, taking up a course in Information Technology with a specialization in mobile and web applications. I enjoy working on creative projects, especially designing websites and developing systems for school. My course is something I’m truly passionate about — though hardware isn’t exactly my strong suit. In the future, I hope to become a full-stack or system developer!
+ </p>
+        <img src="img/doodleImg.png" class="doodleImg" style="margin-left: 10%; margin-top: 3%; margin-bottom: 3%;">    
+    </div>
+
+    <div class="row2">
+        <div class="column3">
+            <p class="casual-text">I pride myself on my capabilities, such as <i><b>adaptability, oral and written communication, creativity, teamwork, and open-mindedness.</b></i> I enjoy going out of my comfort zone to seek endless growth as an individual. Prior to my course, I had no particular experience in programming, except for scripting. Despite this, I am still continuously seeking knowledge to hone my skills and expand my learnings as a beginner in coding. I'm currently learning languages and tools such as HTML, CSS, JavaScript, and basic database management, and I'm eager to delve deeper into the world of technology. I believe that growth is a continuous process, and I’m excited to keep learning, failing, and improving with every line of code I write.</p>
+        </div>
+        <div class="column4">
+            <div class="title">
+                <h2 class="small-title" style="margin-bottom: 5%;"><i>Coding Proficiency</i></h2>
+                <div class="title-row">
+                    <img src="img/html-icon.png" class="lang-icon">
+                    <div class="progress-bar">
+                    <div class="fill fill-html"></div>
+                    </div>
+                </div>
+                <div class="title-row">
+                    <img src="img/css-icon.png" class="lang-icon">
+                    <div class="progress-bar">
+                    <div class="fill fill-css"></div>
+                    </div>
+                </div>
+                <div class="title-row">
+                    <img src="img/js-icon.png" class="lang-icon">
+                    <div class="progress-bar">
+                    <div class="fill fill-js"></div>
+                    </div>
+                </div>
+                <div class="title-row">
+                    <img src="img/java-icon.png" class="lang-icon">
+                    <div class="progress-bar">
+                    <div class="fill fill-java"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+<div class="download-page">
+    <div class="image-container">
+        <img src="img/doodleImg2.png" class="doodleImg2" />
+        <a href="img/Hilario_CV.png" download class="download-btn" >View my <span><b>CV!</b></span></a>
+    </div>
+</div>
+
+<div class="projects-page" id="projects-page">
+    <h1 id="logo" style="margin-left: 5%;margin-top: 8%;"><span class="pink-letter">P</span>rojects.</h1>
+    <p class="casual-text" style="margin-top: 3%;">The projects displayed in this section are what I have developed throughout my college journey. Each one challenged me to apply both logic and creativity, helping me grow not only as a student but also as an aspiring developer. Hopefully, in the future, I’ll be able to showcase even more complex and refined systems that reflect my growth, knowledge, and passion for development.
+
+</p>
+    <div class="row3">
+        <div class="column5">
+            <div class="card">
+                <img src="img/citrine.png" id="logo-img">
+                <div class="card-layer">
+                    <h2 class="card-text"><b>Citrine<br> Financial <br>Institution</b></h2>
+                    <p class=" projects">CFI is a <b><i>banking system</i></b> that aims to provide services that prioritize user convenience, 
+                        enabling smooth and efficient financial transactions, all while ensuring secure access to basic banking services.</p>
+                    <br>
+                    <button type="button" class="projectbtn" onclick="window.location.href='citrine.html'">👁</button>
+                </div>
+                <div class="card-layer2">
+                    <button type="button" class="projectbtn projectbtn2" onclick="window.location.href='citrine.html'">👁</button>
+                </div>
+            </div>
+        </div>    
+        <div class="column6">
+            <div class="card">
+                <img src="img/keebhub.png" id="logo-img">
+                <div class="card-layer">
+                    <h2 class="card-text"><b>Keeb<br> Hub</b></h2>
+                    <p class=" projects">Keeb Hub is a <i><b>mobile application</b></i> that serves as a directory for keyboards and switches. This application was developed through Android Studio. One of the main features of this application is a quiz that can determine what keyboard suits you based on your preference.
+
+</p>
+                    <br>
+                    <button type="button" class="projectbtn" onclick="window.location.href='keebhub.html'">👁</button>
+                </div>
+                <div class="card-layer2">
+                    <button type="button" class="projectbtn projectbtn2" onclick="window.location.href='keebhub.html'">👁</button>
+                </div>
+            </div>
+        </div>
+        <div class="column7">
+            <div class="card">
+                <img src="img/retreat.png" id="logo-img">
+                <div class="card-layer">
+                    <h2 class="card-text"><b>The<br> Retreat</b></h2>
+                    <p class=" projects">The Retreat is a <i><b>hotel management system</b></i> equipped with a variety of features — one of which is the Room Status Management. Through the admin or employee dashboard, users can view all rooms in the hotel and update their status accordingly, such as marking them as available, occupied, under maintenance, or dirty.</p>
+                    <br>
+                    <button type="button" class="projectbtn" onclick="window.location.href='retreat.html'">👁</button>
+                </div>
+                <div class="card-layer2">
+                    <button type="button" class="projectbtn projectbtn2" onclick="window.location.href='retreat.html'">👁</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="contact-page" id="contact-page">
+    <div class="row4">
+        <div class="column8">
+            <h1 class="intro-text2"><span class="pink-letter">C</span>ontact me.</h1>
+        </div>
+        <div class="column9">
+            <p class="casual-text">Feel free to reach out to me through any of the platforms below.
+                I'm always open to connect, collaborate, or simply have a chat!</p>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/Anne.Marga.22/" class="fa fa-facebook"></a>
+                    <a href="mailto:sungaynipower22@gmail.com" class="fa fa-google"></a>
+                    <a href="https://www.instagram.com/annemjh/" class="fa fa-instagram"></a>
+                </div>     
+        </div>
+    </div>
+</div>
+
+
+<div class="footer-page">
+    <p class="casual-text2">Copyright © Margaret Hilario.</p>
+</div>
+
+
+    
+  
+    
+</body>
+</html>
